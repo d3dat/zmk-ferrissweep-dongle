@@ -1548,10 +1548,10 @@
 
         mouse {
             bindings = <
-  &kp BACKSPACE  &kp LC(W)  &kp ESC    &none      &mkp MCLK      &mkp MCLK  &mkp LCLK            &msc SCRL_UP         &msc SCRL_DOWN    &mkp RCLK
-  &mkp RCLK      &kp LALT   &kp LCTRL  &mkp LCLK  &kp LA(TAB)    &kp TAB    &mmv MOVE_LEFT       &mmv MOVE_UP         &mmv MOVE_DOWN    &mmv MOVE_RIGHT
-  &none          &none      &kp LC(C)  &kp LC(V)  &kp LC(TAB)    &kp RCTRL  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_Y(200)  &mmv MOVE_X(200)
-                                       &kp LSHFT  &tog 11        &tog 11    &kp LSHFT
+  &kp LC(Q)  &kp LC(W)  &kp ESC    &kp LC(R)  &kp LC(T)      &mkp MCLK  &mkp LCLK            &msc SCRL_UP         &msc SCRL_DOWN    &mkp RCLK
+  &mkp RCLK  &kp LALT   &kp LCTRL  &mkp LCLK  &kp LA(TAB)    &kp TAB    &mmv MOVE_LEFT       &mmv MOVE_UP         &mmv MOVE_DOWN    &mmv MOVE_RIGHT
+  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(TAB)    &kp RCTRL  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_Y(200)  &mmv MOVE_X(200)
+                                   &kp LSHFT  &tog 11        &tog 11    &kp LSHFT
             >;
 
             display-name = "MOUSE";
