@@ -1034,7 +1034,7 @@
 
         combo_bs {
             bindings = <&kp BACKSPACE>;
-            key-positions = <6 7>;
+            key-positions = <26 27>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
@@ -1300,7 +1300,7 @@
 
         combo_mouse_exit {
             bindings = <&tog 11>;
-            key-positions = <26 27>;
+            key-positions = <6 7>;
             layers = <11>;
         };
 
@@ -1411,7 +1411,7 @@
 
         combo_mouse_none2 {
             bindings = <&none>;
-            key-positions = <26 27>;
+            key-positions = <6 7>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1>;
