@@ -1428,6 +1428,14 @@
             key-positions = <18 28>;
             layers = <11>;
         };
+
+        combo_mouse_none3 {
+            bindings = <&none>;
+            key-positions = <11 12>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
+            layers = <0 1 11>;
+        };
     };
 
     keymap {
@@ -1441,7 +1449,7 @@
             //                    | GUI | LWR | ALT/ENT |   | HYPER/SPC | BKSP  | RSE |
 
             bindings = <
-  &hml LGUI Q  &hml LALT W  &hml LCTRL E  &hml LSHFT R  &kp T     &kp Y   &hmr RSHFT U  &hmr RCTRL I  &hmr RALT O  &hmr RGUI P
+  &hml LGUI Q  &hml LALT W  &hml LCTRL E  &hml LSHFT R  &kp T     &kp Y   &hmr RSHFT U  &hmr RCTRL I  &hmr LALT O  &hmr RGUI P
   &hlt 10 A    &hlt 6 S     &hlt 8 D      &hlt 4 F      &kp G     &kp H   &kp J         &kp K         &kp L        &kp SEMI
   &kp Z        &kp X        &kp C         &kp V         &kp B     &kp N   &kp M         &kp COMMA     &kp DOT      &kp FSLH
                                           &lt 3 SPACE   &mo 11    &mo 11  &lt 3 SPACE
@@ -1452,7 +1460,7 @@
 
         ru {
             bindings = <
-  &hml LGUI RU_CYRILLIC_SHORT_I  &hml LALT RU_CYRILLIC_TSE  &hml LCTRL RU_CYRILLIC_U  &hml LSHFT RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE    &kp RU_CYRILLIC_EN  &hmr RSHFT RU_CYRILLIC_GHE  &hmr RCTRL RU_CYRILLIC_SHA  &hmr RALT RU_CYRILLIC_SHCHA  &hmr RGUI RU_CYRILLIC_ZE
+  &hml LGUI RU_CYRILLIC_SHORT_I  &hml LALT RU_CYRILLIC_TSE  &hml LCTRL RU_CYRILLIC_U  &hml LSHFT RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE    &kp RU_CYRILLIC_EN  &hmr RSHFT RU_CYRILLIC_GHE  &hmr RCTRL RU_CYRILLIC_SHA  &hmr LALT RU_CYRILLIC_SHCHA  &hmr RGUI RU_CYRILLIC_ZE
   &hlt 10 RU_CYRILLIC_EF         &hlt 7 RU_CYRILLIC_YERU    &hlt 9 RU_CYRILLIC_VE     &hlt 5 RU_CYRILLIC_A       &kp RU_CYRILLIC_PE    &kp RU_CYRILLIC_ER  &kp RU_CYRILLIC_O           &kp RU_CYRILLIC_EL          &kp RU_CYRILLIC_DE           &kp RU_CYRILLIC_ZHE
   &kp RU_CYRILLIC_YA             &kp RU_CYRILLIC_CHE        &kp RU_CYRILLIC_ES        &kp RU_CYRILLIC_EM         &kp RU_CYRILLIC_I     &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN   &kp RU_CYRILLIC_BE          &kp RU_CYRILLIC_YU           &kp RU_CYRILLIC_HA
                                                                                       &lt 3 SPACE                &mo 11                &mo 11              &lt 3 SPACE
@@ -1549,10 +1557,10 @@
 
         fn {
             bindings = <
-  &none  &none     &none      &none      &none    &none       &kp F9  &kp F10  &kp F11  &kp F12
-  &none  &sk LALT  &sk LCTRL  &sk LSHFT  &none    &none       &kp F5  &kp F6   &kp F7   &kp F8
-  &none  &none     &none      &none      &none    &bat_print  &kp F1  &kp F2   &kp F3   &kp F4
-                              &kp LGUI   &none    &none       &none
+  &none  &none     &none      &none      &none    &none  &kp F9  &kp F10  &kp F11  &kp F12
+  &none  &sk LALT  &sk LCTRL  &sk LSHFT  &none    &none  &kp F5  &kp F6   &kp F7   &kp F8
+  &none  &none     &none      &none      &none    &none  &kp F1  &kp F2   &kp F3   &kp F4
+                              &kp LGUI   &none    &none  &none
             >;
 
             display-name = "FN";
@@ -1560,10 +1568,10 @@
 
         mouse {
             bindings = <
-  &kp LC(Q)  &kp LC(W)  &kp ESC    &kp LC(R)  &kp LC(T)      &mkp MCLK  &mkp LCLK            &msc SCRL_UP         &msc SCRL_DOWN    &mkp RCLK
-  &mkp RCLK  &kp LALT   &kp LCTRL  &mkp LCLK  &kp LA(TAB)    &kp TAB    &mmv MOVE_LEFT       &mmv MOVE_UP         &mmv MOVE_DOWN    &mmv MOVE_RIGHT
-  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(TAB)    &kp RCTRL  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_Y(200)  &mmv MOVE_X(200)
-                                   &kp LSHFT  &tog 11        &tog 11    &kp LSHFT
+  &kp LC(Q)  &kp LC(W)  &kp ESC    &kp LC(R)  &kp LC(T)      &mkp MCLK      &mkp LCLK            &msc SCRL_UP         &msc SCRL_DOWN    &mkp RCLK
+  &mkp RCLK  &kp LALT   &kp LCTRL  &mkp LCLK  &kp LA(TAB)    &kp TAB        &mmv MOVE_LEFT       &mmv MOVE_UP         &mmv MOVE_DOWN    &mmv MOVE_RIGHT
+  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(TAB)    &kp BACKSPACE  &mmv (MOVE_X(-200))  &mmv (MOVE_Y(-200))  &mmv MOVE_Y(200)  &mmv MOVE_X(200)
+                                   &kp LSHFT  &tog 11        &tog 11        &kp LSHFT
             >;
 
             display-name = "MOUSE";
