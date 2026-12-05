@@ -1477,6 +1477,11 @@
             bindings = <&kp LC(PG_UP)>;
             key-positions = <8 18>;
         };
+
+        c_nav {
+            bindings = <&mo 3>;
+            key-positions = <22 23>;
+        };
     };
 
     keymap {
