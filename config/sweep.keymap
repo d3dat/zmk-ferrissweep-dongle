@@ -484,6 +484,17 @@
             label = "MO_TOG";
             bindings = <&mo>, <&tog>;
         };
+
+        mo_to: mo_to {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <200>;
+            require-prior-idle-ms = <125>;
+            label = "MO_TO";
+            bindings = <&mo>, <&to>;
+        };
     };
 
     macros {
@@ -1034,14 +1045,14 @@
 
         combo_bs {
             bindings = <&kp BACKSPACE>;
-            key-positions = <26 27>;
+            key-positions = <6 7>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
 
         combo_spc {
             bindings = <&kp SPACE>;
-            key-positions = <22 23>;
+            key-positions = <26 27>;
         };
 
         combo_caps_word {
@@ -1061,7 +1072,7 @@
         };
 
         combo_mouse {
-            bindings = <&mo_tog 11 11>;
+            bindings = <&mo_to 11 11>;
             key-positions = <12 13>;
             layers = <0 1>;
             timeout-ms = <70>;
@@ -1419,13 +1430,13 @@
 
         mouse_scroll_left {
             bindings = <&msc SCRL_LEFT>;
-            key-positions = <17 7>;
+            key-positions = <6 16>;
             layers = <11>;
         };
 
         mouse_scroll_right {
             bindings = <&msc SCRL_RIGHT>;
-            key-positions = <18 8>;
+            key-positions = <9 19>;
             layers = <11>;
         };
 
@@ -1455,6 +1466,16 @@
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1>;
+        };
+
+        c_ctrl_pgup {
+            bindings = <&kp LC(PG_UP)>;
+            key-positions = <7 17>;
+        };
+
+        c_ctrl_pgdn {
+            bindings = <&kp LC(PG_UP)>;
+            key-positions = <8 18>;
         };
     };
 
