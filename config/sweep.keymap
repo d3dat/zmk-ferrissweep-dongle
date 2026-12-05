@@ -1431,13 +1431,11 @@
         mouse_scroll_left {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <6 16>;
-            layers = <11>;
         };
 
         mouse_scroll_right {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <9 19>;
-            layers = <11>;
         };
 
         c_to_ru_2 {
