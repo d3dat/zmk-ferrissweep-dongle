@@ -1330,7 +1330,7 @@
             layers = <11>;
         };
 
-        combo_mouse_r {
+        combo_mouse_r_prev {
             bindings = <&mo 11>;
             key-positions = <>;
             layers = <0 1>;
