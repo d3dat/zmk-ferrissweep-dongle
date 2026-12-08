@@ -2,7 +2,9 @@
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 20    // default: 10
 
 #include "keys_ru.h"
+
 //#include <behaviors/bat_print.dtsi>
+
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
@@ -1052,7 +1054,7 @@
 
         combo_spc {
             bindings = <&kp SPACE>;
-            key-positions = <26 27>;
+            key-positions = <25 26>;
         };
 
         combo_caps_word {
@@ -1502,6 +1504,13 @@
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <11>;
+        };
+
+        c_to_en_4 {
+            bindings = <&m_to_en>;
+            key-positions = <26 27>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
         };
     };
 
