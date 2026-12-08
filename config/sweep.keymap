@@ -1313,7 +1313,7 @@
 
         combo_mouse_exit {
             bindings = <&tog 11>;
-            key-positions = <6 7>;
+            key-positions = <>;
             layers = <11>;
         };
 
@@ -1326,7 +1326,7 @@
 
         mouse_esc {
             bindings = <&tog 11>;
-            key-positions = <1 2>;
+            key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <11>;
@@ -1424,7 +1424,7 @@
 
         combo_mouse_none2 {
             bindings = <&none>;
-            key-positions = <6 7>;
+            key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1>;
@@ -1492,7 +1492,7 @@
 
         combo_mouse_r {
             bindings = <&mo_to 11 11>;
-            key-positions = <26 28>;
+            key-positions = <16 18>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1>;
@@ -1500,7 +1500,7 @@
 
         combo_mouse_none_r {
             bindings = <&none>;
-            key-positions = <26 28>;
+            key-positions = <16 18>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <11>;
@@ -1508,7 +1508,7 @@
 
         c_to_en_4 {
             bindings = <&m_to_en>;
-            key-positions = <16 18>;
+            key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
