@@ -1306,7 +1306,7 @@
 
         combo_scroll_lock {
             bindings = <&kp SCROLLLOCK>;
-            key-positions = <27 28>;
+            key-positions = <21 22>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
@@ -1319,7 +1319,7 @@
 
         combo_caps_lock {
             bindings = <&kp CAPS>;
-            key-positions = <21 22>;
+            key-positions = <27 28>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
@@ -1527,6 +1527,11 @@
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1>;
+        };
+
+        c_nav_2 {
+            bindings = <&mo 3>;
+            key-positions = <11 13>;
         };
     };
 
