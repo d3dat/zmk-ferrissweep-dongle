@@ -1031,7 +1031,7 @@
 
         combo_esc {
             bindings = <&kp ESC>;
-            key-positions = <1 2 3>;
+            key-positions = <1 2>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
             layers = <0 1 2 3 4 5 7 6 8 9 10 11>;
@@ -1319,7 +1319,7 @@
 
         combo_caps_lock {
             bindings = <&kp CAPS>;
-            key-positions = <>;
+            key-positions = <11 13>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
@@ -1511,6 +1511,22 @@
             key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
+        };
+
+        combo_esc_2 {
+            bindings = <&kp ESC>;
+            key-positions = <11 12 13>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
+            layers = <0 1 2 3 4 5 7 6 8 9 10 11>;
+        };
+
+        combo_caps_word_2 {
+            bindings = <&caps_word>;
+            key-positions = <16 18>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
+            layers = <0 1>;
         };
     };
 
