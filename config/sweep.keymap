@@ -1319,7 +1319,7 @@
 
         combo_caps_lock {
             bindings = <&kp CAPS>;
-            key-positions = <11 13>;
+            key-positions = <21 22>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
         };
