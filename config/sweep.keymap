@@ -1445,7 +1445,6 @@
             key-positions = <17 18>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1 11>;
         };
 
         c_to_en_2 {
@@ -1509,10 +1508,9 @@
 
         c_to_en_4 {
             bindings = <&m_to_en>;
-            key-positions = <17 18>;
+            key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <4 5>;
         };
 
         combo_esc_2 {
