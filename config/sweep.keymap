@@ -1445,6 +1445,7 @@
             key-positions = <17 18>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
+            layers = <0 11>;
         };
 
         c_to_en_2 {
