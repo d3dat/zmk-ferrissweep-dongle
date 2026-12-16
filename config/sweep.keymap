@@ -1508,9 +1508,10 @@
 
         c_to_en_4 {
             bindings = <&m_to_en>;
-            key-positions = <>;
+            key-positions = <17 18>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
+            layers = <5>;
         };
 
         combo_esc_2 {
@@ -1532,6 +1533,14 @@
         c_nav_2 {
             bindings = <&mo 3>;
             key-positions = <11 13>;
+        };
+
+        c_to_en_5 {
+            bindings = <&none>;
+            key-positions = <17 18>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
+            layers = <4>;
         };
     };
 
