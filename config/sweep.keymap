@@ -1242,9 +1242,9 @@
 
         caps_word {
             bindings = <&m_caps_word>;
-            key-positions = <>;
-            timeout-ms = <30>;
-            require-prior-idle-ms = <200>;
+            key-positions = <6 8>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <250>;
         };
 
         to_ru {
@@ -1508,9 +1508,9 @@
 
         c_to_en_4 {
             bindings = <&m_to_en>;
-            key-positions = <>;
-            timeout-ms = <70>;
-            require-prior-idle-ms = <250>;
+            key-positions = <16 18>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
         };
 
         combo_esc_2 {
@@ -1523,15 +1523,22 @@
 
         combo_caps_word_2 {
             bindings = <&caps_word>;
-            key-positions = <16 18>;
+            key-positions = <>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
         };
 
         c_nav_2 {
             bindings = <&mo 3>;
             key-positions = <11 13>;
+        };
+
+        combo_esc_3 {
+            bindings = <&kp ESC>;
+            key-positions = <7 8>;
+            timeout-ms = <70>;
+            require-prior-idle-ms = <250>;
+            layers = <0 1 2 3 4 5 7 6 8 9 10 11>;
         };
     };
 
