@@ -1041,8 +1041,8 @@
             bindings = <&kp RET>;
             key-positions = <17 16>;
             layers = <0 1 2 3 4 5 6 7 8 9 10 11>;
-            require-prior-idle-ms = <250>;
-            timeout-ms = <70>;
+            require-prior-idle-ms = <350>;
+            timeout-ms = <50>;
         };
 
         combo_bs {
@@ -1077,8 +1077,8 @@
             bindings = <&mo_to 11 11>;
             key-positions = <12 13>;
             layers = <0 1>;
-            timeout-ms = <70>;
-            require-prior-idle-ms = <250>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
         };
 
         combo_bootloader_l {
@@ -1443,15 +1443,15 @@
         c_to_ru_2 {
             bindings = <&m_to_ru>;
             key-positions = <17 18>;
-            timeout-ms = <70>;
-            require-prior-idle-ms = <250>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
         };
 
         c_to_en_2 {
             bindings = <&m_to_en>;
             key-positions = <12 11>;
-            timeout-ms = <70>;
-            require-prior-idle-ms = <250>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
         };
 
         combo_mouse_exit_2 {
