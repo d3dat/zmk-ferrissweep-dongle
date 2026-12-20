@@ -1590,10 +1590,10 @@
 
         ext {
             bindings = <
-  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS        &kp MINUS        &kp DQT    &kp COLON      &kp SEMI
-  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp UNDERSCORE  &kp BACKSPACE    &mm_comma  &mm_dot        &kp ASTERISK
-  &none     &none          &none      &none      &none    &kp QMARK       &kp EXCLAMATION  &kp SQT    &kp AMPERSAND  &kp TILDE
-                                      &kp LSHFT  &none    &none           &none
+  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS   &kp MINUS        &kp DQT    &kp COLON      &kp SEMI
+  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp TAB    &kp BACKSPACE    &mm_comma  &mm_dot        &kp ASTERISK
+  &none     &none          &none      &none      &none    &kp QMARK  &kp EXCLAMATION  &kp SQT    &kp AMPERSAND  &kp TILDE
+                                      &kp LSHFT  &none    &none      &none
             >;
 
             display-name = "EXT";
@@ -1601,10 +1601,10 @@
 
         ext_ru {
             bindings = <
-  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS           &kp RU_MINUS        &kp RU_DQT   &kp RU_COLON   &kp RU_SEMICOLON
-  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp RU_UNDERSCORE  &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
-  &none     &none          &none      &none      &none    &kp RU_QUESTION    &kp RU_EXCLAMATION  &kp PERCENT  &kp RU_NUMERO  &kp RU_SLASH
-                                      &kp LSHFT  &none    &none              &kp SPACE
+  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS         &kp RU_MINUS        &kp RU_DQT   &kp RU_COLON   &kp RU_SEMICOLON
+  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp TAB          &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
+  &none     &none          &none      &none      &none    &kp RU_QUESTION  &kp RU_EXCLAMATION  &kp PERCENT  &kp RU_NUMERO  &kp RU_SLASH
+                                      &kp LSHFT  &none    &none            &kp SPACE
             >;
 
             display-name = "EXT RU";
@@ -1613,20 +1613,20 @@
         sym {
             display-name = "SYM ";
             bindings = <
-  &none     &none  &none      &none      &none    &kp GRAVE      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-  &kp LGUI  &none  &kp LCTRL  &kp LSHFT  &none    &kp CARET      &kp PIPE              &kp AT_SIGN            &kp HASH          &kp DOLLAR
-  &none     &none  &none      &none      &none    &kp BACKSLASH  &kp LESS_THAN         &kp GREATER_THAN       &kp LEFT_BRACE    &kp RIGHT_BRACE
-                              &kp LALT   &none    &none          &none
+  &none     &none  &kp UNDERSCORE  &none      &none    &kp GRAVE      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+  &kp LGUI  &none  &kp LCTRL       &kp LSHFT  &none    &kp CARET      &kp PIPE              &kp AT_SIGN            &kp HASH          &kp DOLLAR
+  &none     &none  &none           &none      &none    &kp BACKSLASH  &kp LESS_THAN         &kp GREATER_THAN       &kp LEFT_BRACE    &kp RIGHT_BRACE
+                                   &kp LALT   &none    &none          &none
             >;
         };
 
         sym_ru {
             display-name = "SYM RU";
             bindings = <
-  &none     &none  &none      &none      &none    &m_kp_en GRAVE  &kp RU_LEFT_PARENTHESIS    &kp RU_RIGHT_PARENTHESIS  &m_kp_en LEFT_BRACKET  &m_kp_en RIGHT_BRACKET
-  &kp LGUI  &none  &kp LCTRL  &kp LSHFT  &none    &none           &kp RU_CYRILLIC_HARD_SIGN  &kp RU_CYRILLIC_IO        &kp RU_CYRILLIC_E      &none
-  &none     &none  &none      &none      &none    &none           &m_kp_en LESS_THAN         &m_kp_en GREATER_THAN     &m_kp_en HASH          &m_kp_en SLASH
-                              &kp LALT   &none    &none           &none
+  &none     &none  &kp RU_UNDERSCORE  &none      &none    &m_kp_en GRAVE  &kp RU_LEFT_PARENTHESIS    &kp RU_RIGHT_PARENTHESIS  &m_kp_en LEFT_BRACKET  &m_kp_en RIGHT_BRACKET
+  &kp LGUI  &none  &kp LCTRL          &kp LSHFT  &none    &none           &kp RU_CYRILLIC_HARD_SIGN  &kp RU_CYRILLIC_IO        &kp RU_CYRILLIC_E      &none
+  &none     &none  &none              &none      &none    &none           &m_kp_en LESS_THAN         &m_kp_en GREATER_THAN     &m_kp_en HASH          &m_kp_en SLASH
+                                      &kp LALT   &none    &none           &none
             >;
         };
 
