@@ -1582,7 +1582,7 @@
   &none         &kp BACKSPACE  &kp ESCAPE  &key_repeat  &kp CAPS          &kp INS    &kp HOME       &kp PG_UP  &kp PG_DN  &kp END
   &kp LEFT_GUI  &kp LALT       &kp LCTRL   &kp LSHFT    &swap_win         &kp TAB    &kp LEFT       &kp UP     &kp DOWN   &kp RIGHT
   &kp LC(Z)     &kp LC(X)      &kp LC(C)   &kp LC(V)    &swap_tab         &kp SPACE  &kp BACKSPACE  &kp RET    &kp DEL    &kp ESC
-                                           &none        &macro_mod_off    &m_handy   &none
+                                           &kp LSHFT    &macro_mod_off    &m_handy   &none
             >;
 
             display-name = "NAV";
