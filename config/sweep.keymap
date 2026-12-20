@@ -1590,10 +1590,10 @@
 
         ext {
             bindings = <
-  &kp LGUI  &kp BACKSPACE  &kp ESC        &none            &none    &kp PLUS        &kp MINUS        &kp DQT    &kp COLON      &kp SEMI
-  &kp LGUI  &kp LALT       &mo_tog 11 11  &none            &none    &kp UNDERSCORE  &kp BACKSPACE    &mm_comma  &mm_dot        &kp ASTERISK
-  &none     &none          &none          &none            &none    &kp QMARK       &kp EXCLAMATION  &kp SQT    &kp AMPERSAND  &kp TILDE
-                                          &tp LCTRL SPACE  &none    &none           &none
+  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS        &kp MINUS        &kp DQT    &kp COLON      &kp SEMI
+  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp UNDERSCORE  &kp BACKSPACE    &mm_comma  &mm_dot        &kp ASTERISK
+  &none     &none          &none      &none      &none    &kp QMARK       &kp EXCLAMATION  &kp SQT    &kp AMPERSAND  &kp TILDE
+                                      &kp LSHFT  &none    &none           &none
             >;
 
             display-name = "EXT";
@@ -1601,10 +1601,10 @@
 
         ext_ru {
             bindings = <
-  &kp LGUI  &kp BACKSPACE  &kp ESC        &none            &none    &kp PLUS           &kp RU_MINUS        &kp RU_DQT   &kp RU_COLON   &kp RU_SEMICOLON
-  &kp LGUI  &kp LALT       &mo_tog 11 11  &none            &none    &kp RU_UNDERSCORE  &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
-  &none     &none          &none          &none            &none    &kp RU_QUESTION    &kp RU_EXCLAMATION  &kp PERCENT  &kp RU_NUMERO  &kp RU_SLASH
-                                          &tp LCTRL SPACE  &none    &none              &kp SPACE
+  &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS           &kp RU_MINUS        &kp RU_DQT   &kp RU_COLON   &kp RU_SEMICOLON
+  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp RU_UNDERSCORE  &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
+  &none     &none          &none      &none      &none    &kp RU_QUESTION    &kp RU_EXCLAMATION  &kp PERCENT  &kp RU_NUMERO  &kp RU_SLASH
+                                      &kp LSHFT  &none    &none              &kp SPACE
             >;
 
             display-name = "EXT RU";
