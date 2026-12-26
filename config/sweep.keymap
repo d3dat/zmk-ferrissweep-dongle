@@ -1513,7 +1513,7 @@
         c_ctrl_pgdn {
             bindings = <&kp LC(PAGE_DOWN)>;
             key-positions = <8 18>;
-            layers = <0 1 2>;
+            layers = <0 1 2 11>;
         };
 
         c_nav {
