@@ -619,10 +619,10 @@
             bindings =
                 <&m_en>,
                 <&macro_press>,
-                <&mo 0 &mo 22>,
+                <&mo 0 &mo 23>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 22 &mo 0>,
+                <&mo 23 &mo 0>,
                 <&macro_tap>,
                 <&m_ru>;
 
@@ -634,7 +634,7 @@
         m_warpd_hint: macro_warpd_hint {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp F16 &tog 13>;
+            bindings = <&kp F16 &tog 15>;
             label = "MACRO_WARPD_HINT";
             wait-ms = <0>;
             tap-ms = <0>;
@@ -643,7 +643,7 @@
         m_warpd_esc: macro_warpd_esc {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp ESC &tog 13>;
+            bindings = <&kp ESC &tog 15>;
             label = "MACRO_WARPD_ESC";
             wait-ms = <0>;
             tap-ms = <0>;
@@ -652,7 +652,7 @@
         m_warpd_click: macro_warpd_click {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp ESC &mkp LCLK &tog 13>;
+            bindings = <&kp ESC &mkp LCLK &tog 15>;
             label = "MACRO_WARPD_CLICK";
             wait-ms = <0>;
             tap-ms = <0>;
@@ -798,10 +798,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LCTRL &mo 14>,
+                <&kp LCTRL &mo 15>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 14 &kp LCTRL>;
+                <&mo 15 &kp LCTRL>;
 
             label = "M_CTRL";
             wait-ms = <0>;
@@ -813,10 +813,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LALT &mo 14>,
+                <&kp LALT &mo 15>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 14 &kp LALT>;
+                <&mo 15 &kp LALT>;
 
             label = "M_ALT";
             wait-ms = <0>;
@@ -828,10 +828,10 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp LGUI &mo 14>,
+                <&kp LGUI &mo 15>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 14 &kp LGUI>;
+                <&mo 15 &kp LGUI>;
 
             label = "M_GUI";
             wait-ms = <0>;
@@ -843,11 +843,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&mo 14>,
+                <&mo 15>,
                 <&macro_tap>,
                 <&kp Z>,
                 <&macro_release>,
-                <&mo 14>;
+                <&mo 15>;
 
             label = "M_C_Z";
             wait-ms = <0>;
@@ -859,11 +859,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&mo 14>,
+                <&mo 15>,
                 <&macro_tap>,
                 <&kp X>,
                 <&macro_release>,
-                <&mo 14>;
+                <&mo 15>;
 
             label = "M_C_X";
             wait-ms = <0>;
@@ -875,11 +875,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&mo 14>,
+                <&mo 15>,
                 <&macro_tap>,
                 <&kp C>,
                 <&macro_release>,
-                <&mo 14>;
+                <&mo 15>;
 
             label = "M_C_C";
             wait-ms = <0>;
@@ -891,11 +891,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&mo 14>,
+                <&mo 15>,
                 <&macro_tap>,
                 <&kp V>,
                 <&macro_release>,
-                <&mo 14>;
+                <&mo 15>;
 
             label = "M_C_V";
             wait-ms = <0>;
@@ -907,10 +907,10 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_press>,
-                <&macro_param_1to1 &kp MACRO_PLACEHOLDER &mo 14>,
+                <&macro_param_1to1 &kp MACRO_PLACEHOLDER &mo 15>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 14 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
+                <&mo 15 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
 
             label = "MOD";
             wait-ms = <0>;
@@ -923,10 +923,10 @@
             bindings =
                 <&kp CAPS>,
                 <&macro_press>,
-                <&macro_param_1to1 &kp MACRO_PLACEHOLDER &mo 14>,
+                <&macro_param_1to1 &kp MACRO_PLACEHOLDER &mo 15>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&mo 14 &macro_param_1to1 &kp MACRO_PLACEHOLDER>,
+                <&mo 15 &macro_param_1to1 &kp MACRO_PLACEHOLDER>,
                 <&macro_tap>,
                 <&kp LS(CAPS)>;
 
@@ -1033,6 +1033,24 @@
             wait-ms = <0>;
             tap-ms = <0>;
         };
+
+        m_to_nesito: m_to_nesito {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&to 2 &m_ru>;
+            label = "M_TO_NESITO";
+            wait-ms = <0>;
+            tap-ms = <0>;
+        };
+
+        m_to_nesito_2: m_to_nesito_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&to 12 &m_ru>;
+            label = "M_TO_NESITO_2";
+            wait-ms = <0>;
+            tap-ms = <0>;
+        };
     };
 
     combos {
@@ -1043,7 +1061,7 @@
             key-positions = <1 2>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1 2 3 4 5 7 6 8 9 10 11>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 11>;
         };
 
         combo_ret {
@@ -1059,7 +1077,7 @@
             key-positions = <6 7>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1 2 3 4 6 5 7 8 9 10 11>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 11>;
         };
 
         combo_spc {
@@ -1087,7 +1105,6 @@
         combo_mouse {
             bindings = <&mo_to 11 11>;
             key-positions = <12 13>;
-            layers = <0 1>;
             timeout-ms = <70>;
             require-prior-idle-ms = <350>;
         };
@@ -1113,7 +1130,7 @@
             key-positions = <20 24>;
             timeout-ms = <100>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         c_bootloader_r {
@@ -1121,7 +1138,7 @@
             key-positions = <29 25>;
             timeout-ms = <100>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         c_l_click {
@@ -1171,8 +1188,8 @@
         };
 
         c_ru_alt {
-            bindings = <&tog 2>;
-            key-positions = <33 34 32>;
+            bindings = <&tog 14>;
+            key-positions = <34>;
             layers = <0 1>;
         };
 
@@ -1195,7 +1212,7 @@
             key-positions = <>;
             timeout-ms = <30>;
             require-prior-idle-ms = <200>;
-            layers = <0 1 2 3 4 5 6 7 8 9 10 11>;
+            layers = <0 1 14 3 4 5 6 7 8 9 10 11>;
         };
 
         space {
@@ -1256,10 +1273,10 @@
 
         caps_word {
             bindings = <&m_caps_word>;
-            key-positions = <6 8>;
+            key-positions = <8 7>;
             timeout-ms = <50>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         to_ru {
@@ -1298,25 +1315,25 @@
         combo_warpd_esc {
             bindings = <&m_warpd_esc>;
             key-positions = <>;
-            layers = <13 14>;
+            layers = <15 15>;
         };
 
         combo_warpd_click {
             bindings = <&m_warpd_click>;
             key-positions = <>;
-            layers = <13 14>;
+            layers = <15 15>;
         };
 
         esc {
             bindings = <&kp ESC>;
             key-positions = <>;
-            layers = <0 1 2 3 4 5 6 7 8 9 10>;
+            layers = <0 1 14 3 4 5 6 7 8 9 10>;
         };
 
         warpd_esc {
             bindings = <&m_warpd_esc>;
             key-positions = <>;
-            layers = <13 14>;
+            layers = <15 15>;
         };
 
         combo_scroll_lock {
@@ -1324,7 +1341,7 @@
             key-positions = <21 22>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         combo_mouse_exit {
@@ -1338,7 +1355,7 @@
             key-positions = <27 28>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         mouse_esc {
@@ -1360,7 +1377,7 @@
             key-positions = <>;
             timeout-ms = <30>;
             require-prior-idle-ms = <200>;
-            layers = <0 1 2 3 4 5 7 6 8 9 10>;
+            layers = <0 1 14 3 4 5 7 6 8 9 10>;
         };
 
         combo_ssk_shift {
@@ -1450,13 +1467,13 @@
         mouse_scroll_left {
             bindings = <&msc SCRL_LEFT>;
             key-positions = <6 16>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
         };
 
         mouse_scroll_right {
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <9 19>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
         };
 
         c_to_ru_2 {
@@ -1464,7 +1481,6 @@
             key-positions = <17 18>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 11>;
         };
 
         c_to_en_2 {
@@ -1472,7 +1488,6 @@
             key-positions = <12 11>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 11>;
         };
 
         combo_mouse_exit_2 {
@@ -1492,27 +1507,19 @@
         c_ctrl_pgup {
             bindings = <&kp LC(PG_UP)>;
             key-positions = <7 17>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
         };
 
         c_ctrl_pgdn {
             bindings = <&kp LC(PAGE_DOWN)>;
             key-positions = <8 18>;
-            layers = <0 1 11>;
+            layers = <0 1 2>;
         };
 
         c_nav {
             bindings = <&mo 3>;
             key-positions = <22 23>;
-            layers = <0 1 11>;
-        };
-
-        c_to_en_3 {
-            bindings = <&m_to_en>;
-            key-positions = <16 17 18>;
-            timeout-ms = <70>;
-            require-prior-idle-ms = <250>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
         };
 
         combo_mouse_r {
@@ -1520,7 +1527,7 @@
             key-positions = <6 7 8>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1>;
+            layers = <0 1 2>;
         };
 
         combo_mouse_none_r {
@@ -1533,7 +1540,7 @@
 
         c_to_en_4 {
             bindings = <&m_to_en>;
-            key-positions = <16 18>;
+            key-positions = <>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
             layers = <0 1 11>;
@@ -1544,7 +1551,7 @@
             key-positions = <11 12 13>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1 2 3 4 5 7 6 8 9 10 11>;
+            layers = <0 1 2 3 4 5 6 7 8 9 10 11>;
         };
 
         combo_caps_word_2 {
@@ -1557,15 +1564,29 @@
         c_nav_2 {
             bindings = <&mo 3>;
             key-positions = <11 13>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
         };
 
         combo_esc_3 {
             bindings = <&kp ESC>;
-            key-positions = <7 8>;
+            key-positions = <16 18 17>;
             timeout-ms = <70>;
             require-prior-idle-ms = <250>;
-            layers = <0 1 11>;
+            layers = <0 1 2 11>;
+        };
+
+        c_to_nesito {
+            bindings = <&m_to_nesito>;
+            key-positions = <18 19>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
+        };
+
+        c_to_nesito_2 {
+            bindings = <&m_to_nesito_2>;
+            key-positions = <28 29>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <350>;
         };
     };
 
@@ -1580,10 +1601,10 @@
             //                    | GUI | LWR | ALT/ENT |   | HYPER/SPC | BKSP  | RSE |
 
             bindings = <
-  &hml LGUI Q  &hml LALT W  &hml LCTRL E  &hml LSHFT R  &kp T     &kp Y       &hmr RSHFT U  &hmr RCTRL I  &hmr LALT O  &hmr RGUI P
-  &hlt 10 A    &hlt 6 S     &hlt 8 D      &hlt 4 F      &kp G     &kp H       &kp J         &kp K         &kp L        &kp SEMI
-  &kp Z        &kp X        &kp C         &kp V         &kp B     &kp N       &kp M         &kp COMMA     &kp DOT      &kp FSLH
-                                          &lt 3 SPACE   &mo 11    &m_to_ru_2  &lt 3 SPACE
+  &hml LGUI Q  &hml LALT W  &hml LCTRL E  &hml LSHFT R  &kp T       &kp Y  &hmr RSHFT U  &hmr RCTRL I  &hmr LALT O  &hmr RGUI P
+  &hlt 10 A    &hlt 6 S     &hlt 8 D      &hlt 4 F      &kp G       &kp H  &kp J         &kp K         &kp L        &kp SEMI
+  &kp Z        &kp X        &kp C         &kp V         &kp B       &kp N  &kp M         &kp COMMA     &kp DOT      &kp FSLH
+                                          &lt 3 SPACE   &m_handy    &none  &none
             >;
 
             display-name = "EN";
@@ -1594,29 +1615,28 @@
   &hml LGUI RU_CYRILLIC_SHORT_I  &hml LALT RU_CYRILLIC_TSE  &hml LCTRL RU_CYRILLIC_U  &hml LSHFT RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE    &kp RU_CYRILLIC_EN  &hmr RSHFT RU_CYRILLIC_GHE  &hmr RCTRL RU_CYRILLIC_SHA  &hmr LALT RU_CYRILLIC_SHCHA  &hmr RGUI RU_CYRILLIC_ZE
   &hlt 10 RU_CYRILLIC_EF         &hlt 7 RU_CYRILLIC_YERU    &hlt 9 RU_CYRILLIC_VE     &hlt 5 RU_CYRILLIC_A       &kp RU_CYRILLIC_PE    &kp RU_CYRILLIC_ER  &kp RU_CYRILLIC_O           &kp RU_CYRILLIC_EL          &kp RU_CYRILLIC_DE           &kp RU_CYRILLIC_ZHE
   &kp RU_CYRILLIC_YA             &kp RU_CYRILLIC_CHE        &kp RU_CYRILLIC_ES        &kp RU_CYRILLIC_EM         &kp RU_CYRILLIC_I     &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN   &kp RU_CYRILLIC_BE          &kp RU_CYRILLIC_YU           &kp RU_CYRILLIC_HA
-                                                                                      &lt 3 SPACE                &mo 11                &m_to_ru_2          &lt 3 SPACE
+                                                                                      &lt 3 SPACE                &m_handy              &none               &none
             >;
 
             display-name = "RU";
         };
 
-        ru_alt {
+        nesito {
+            display-name = "NESITO";
             bindings = <
-  &kp RU_CYRILLIC_ZHE     &kp RU_CYRILLIC_DE      &kp RU_CYRILLIC_ER     &kp RU_CYRILLIC_PE         &kp RU_CYRILLIC_GHE          &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_YA    &kp RU_CYRILLIC_I                                &kp RU_CYRILLIC_CHE              &kp RU_CYRILLIC_HA
-  &hlt 10 RU_CYRILLIC_VE  &hlt 11 RU_CYRILLIC_ES  &hlt 9 RU_CYRILLIC_TE  &hlt 5 RU_CYRILLIC_EN      &hlt_ext 0 RU_CYRILLIC_EL    &kp RU_CYRILLIC_U     &hlt 0 RU_CYRILLIC_O  &tp RU_CYRILLIC_IO RU_CYRILLIC_IE                &tp RU_CYRILLIC_E RU_CYRILLIC_A  &kp RU_CYRILLIC_KA
-  &kp RU_CYRILLIC_TSE     &kp RU_CYRILLIC_BE      &kp RU_CYRILLIC_ZE     &hlt_sym 0 RU_CYRILLIC_EM  &kp RU_CYRILLIC_SHORT_I      &kp RU_CYRILLIC_EF    &kp RU_CYRILLIC_SHA   &tp RU_CYRILLIC_HARD_SIGN RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_YU               &kp RU_CYRILLIC_SHCHA
-                                                                         &lt 3 SPACE                &mo 11                       &mo 11                &lt 0 SPACE
+  &hml LGUI RU_CYRILLIC_CHE  &hml LALT RU_CYRILLIC_PE  &hml LCTRL RU_CYRILLIC_ER  &hml LSHFT RU_CYRILLIC_EM  &kp RU_CYRILLIC_TSE    &kp RU_CYRILLIC_YU     &hmr RSHFT RU_CYRILLIC_KA  &hmr RCTRL RU_CYRILLIC_A  &hmr LALT RU_CYRILLIC_U  &hmr RGUI RU_CYRILLIC_SOFT_SIGN
+  &hlt 10 RU_CYRILLIC_VE     &hlt 7 RU_CYRILLIC_EN     &hlt 9 RU_CYRILLIC_ES      &hlt 5 RU_CYRILLIC_TE      &kp RU_CYRILLIC_ZE     &kp RU_CYRILLIC_SHA    &kp RU_CYRILLIC_O          &kp RU_CYRILLIC_I         &kp RU_CYRILLIC_IE       &kp RU_CYRILLIC_YA
+  &kp RU_CYRILLIC_GHE        &kp RU_CYRILLIC_BE        &kp RU_CYRILLIC_DE         &kp RU_CYRILLIC_EL         &kp RU_CYRILLIC_ZHE    &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_YERU       &kp RU_CYRILLIC_SHORT_I   &kp RU_CYRILLIC_HA       &kp RU_CYRILLIC_EF
+                                                                                  &lt 3 SPACE                &m_handy               &none                  &none
             >;
-
-            display-name = "RU ALT";
         };
 
         nav {
             bindings = <
-  &none         &kp BACKSPACE  &kp ESCAPE  &key_repeat  &kp CAPS          &kp INS    &kp HOME       &kp PG_UP  &kp PG_DN  &kp END
-  &kp LEFT_GUI  &kp LALT       &kp LCTRL   &kp LSHFT    &swap_win         &kp TAB    &kp LEFT       &kp UP     &kp DOWN   &kp RIGHT
-  &kp LC(Z)     &kp LC(X)      &kp LC(C)   &kp LC(V)    &swap_tab         &kp SPACE  &kp BACKSPACE  &kp RET    &kp DEL    &kp ESC
-                                           &kp LSHFT    &macro_mod_off    &m_handy   &none
+  &none         &kp BACKSPACE  &kp ESCAPE  &key_repeat  &kp CAPS     &kp INS         &kp HOME       &kp PG_UP  &kp PG_DN  &kp END
+  &kp LEFT_GUI  &kp LALT       &kp LCTRL   &kp LSHFT    &swap_win    &kp UNDERSCORE  &kp LEFT       &kp UP     &kp DOWN   &kp RIGHT
+  &kp LC(Z)     &kp LC(X)      &kp LC(C)   &kp LC(V)    &swap_tab    &kp SPACE       &kp BACKSPACE  &kp RET    &kp DEL    &kp ESC
+                                           &kp LSHFT    &none        &none           &none
             >;
 
             display-name = "NAV";
@@ -1636,7 +1656,7 @@
         ext_ru {
             bindings = <
   &kp LGUI  &kp BACKSPACE  &kp ESC    &none      &none    &kp PLUS         &kp RU_MINUS        &kp RU_DQT   &kp RU_COLON   &kp RU_SEMICOLON
-  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp TAB          &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
+  &kp LGUI  &kp LALT       &kp LCTRL  &none      &none    &kp UNDERSCORE   &kp BACKSPACE       &mm_r_comma  &mm_r_dot      &kp RU_ASTERISK
   &none     &none          &none      &none      &none    &kp RU_QUESTION  &kp RU_EXCLAMATION  &kp PERCENT  &kp RU_NUMERO  &kp RU_SLASH
                                       &kp LSHFT  &none    &none            &kp SPACE
             >;
@@ -1647,20 +1667,20 @@
         sym {
             display-name = "SYM ";
             bindings = <
-  &none     &none  &kp UNDERSCORE  &none      &none    &kp GRAVE      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
-  &kp LGUI  &none  &kp LCTRL       &kp LSHFT  &none    &kp CARET      &kp PIPE              &kp AT_SIGN            &kp HASH          &kp DOLLAR
-  &none     &none  &none           &none      &none    &kp BACKSLASH  &kp LESS_THAN         &kp GREATER_THAN       &kp LEFT_BRACE    &kp RIGHT_BRACE
-                                   &kp LALT   &none    &none          &none
+  &none     &none  &none      &none      &none    &kp GRAVE      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET
+  &kp LGUI  &none  &kp LCTRL  &kp LSHFT  &none    &kp CARET      &kp PIPE              &kp AT_SIGN            &kp HASH          &kp DOLLAR
+  &none     &none  &none      &none      &none    &kp BACKSLASH  &kp LESS_THAN         &kp GREATER_THAN       &kp LEFT_BRACE    &kp RIGHT_BRACE
+                              &kp LALT   &none    &none          &none
             >;
         };
 
         sym_ru {
             display-name = "SYM RU";
             bindings = <
-  &none     &none  &kp RU_UNDERSCORE  &none      &none    &m_kp_en GRAVE  &kp RU_LEFT_PARENTHESIS    &kp RU_RIGHT_PARENTHESIS  &m_kp_en LEFT_BRACKET  &m_kp_en RIGHT_BRACKET
-  &kp LGUI  &none  &kp LCTRL          &kp LSHFT  &none    &none           &kp RU_CYRILLIC_HARD_SIGN  &kp RU_CYRILLIC_IO        &kp RU_CYRILLIC_E      &none
-  &none     &none  &none              &none      &none    &none           &m_kp_en LESS_THAN         &m_kp_en GREATER_THAN     &m_kp_en HASH          &m_kp_en SLASH
-                                      &kp LALT   &none    &none           &none
+  &none     &none  &none      &none      &none    &m_kp_en GRAVE  &kp RU_LEFT_PARENTHESIS  &kp RU_RIGHT_PARENTHESIS   &m_kp_en LEFT_BRACKET  &m_kp_en RIGHT_BRACKET
+  &kp LGUI  &none  &kp LCTRL  &kp LSHFT  &none    &none           &kp RU_CYRILLIC_E        &kp RU_CYRILLIC_HARD_SIGN  &kp RU_CYRILLIC_IO     &none
+  &none     &none  &none      &none      &none    &none           &m_kp_en LESS_THAN       &m_kp_en GREATER_THAN      &m_kp_en HASH          &m_kp_en SLASH
+                              &kp LALT   &none    &none           &none
             >;
         };
 
@@ -1708,20 +1728,31 @@
             display-name = "MOUSE";
         };
 
-        ru_2 {
-            display-name = "RU_2";
+        nesito_2 {
+            display-name = "NESITO_2";
             bindings = <
   &kp RU_CYRILLIC_CHE  &kp RU_CYRILLIC_PE  &kp RU_CYRILLIC_ER  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_TSE    &kp RU_CYRILLIC_YU     &kp RU_CYRILLIC_KA    &kp RU_CYRILLIC_A        &kp RU_CYRILLIC_U   &kp RU_CYRILLIC_SOFT_SIGN
   &kp RU_CYRILLIC_VE   &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_ZE     &kp RU_CYRILLIC_SHA    &kp RU_CYRILLIC_O     &kp RU_CYRILLIC_I        &kp RU_CYRILLIC_IE  &kp RU_CYRILLIC_YA
   &kp RU_CYRILLIC_GHE  &kp RU_CYRILLIC_BE  &kp RU_CYRILLIC_DE  &kp RU_CYRILLIC_EL  &kp RU_CYRILLIC_ZHE    &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_HA  &kp RU_CYRILLIC_EF
-                                                               &kp SPACE           &none                  &m_to_en               &none
+                                                               &kp SPACE           &none                  &none                  &none
             >;
+        };
+
+        ru_alt {
+            bindings = <
+  &kp RU_CYRILLIC_ZHE     &kp RU_CYRILLIC_DE      &kp RU_CYRILLIC_ER     &kp RU_CYRILLIC_PE         &kp RU_CYRILLIC_GHE          &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_YA    &kp RU_CYRILLIC_I                                &kp RU_CYRILLIC_CHE              &kp RU_CYRILLIC_HA
+  &hlt 10 RU_CYRILLIC_VE  &hlt 11 RU_CYRILLIC_ES  &hlt 9 RU_CYRILLIC_TE  &hlt 5 RU_CYRILLIC_EN      &hlt_ext 0 RU_CYRILLIC_EL    &kp RU_CYRILLIC_U     &hlt 0 RU_CYRILLIC_O  &tp RU_CYRILLIC_IO RU_CYRILLIC_IE                &tp RU_CYRILLIC_E RU_CYRILLIC_A  &kp RU_CYRILLIC_KA
+  &kp RU_CYRILLIC_TSE     &kp RU_CYRILLIC_BE      &kp RU_CYRILLIC_ZE     &hlt_sym 0 RU_CYRILLIC_EM  &kp RU_CYRILLIC_SHORT_I      &kp RU_CYRILLIC_EF    &kp RU_CYRILLIC_SHA   &tp RU_CYRILLIC_HARD_SIGN RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_YU               &kp RU_CYRILLIC_SHCHA
+                                                                         &lt 3 SPACE                &mo 11                       &mo 11                &lt 0 SPACE
+            >;
+
+            display-name = "RU ALT";
         };
 
         hint {
             bindings = <
   &kp Q  &kp W  &m_warpd_esc  &kp R           &kp T             &kp Y  &kp U  &kp I      &kp O    &kp P
-  &kp A  &kp S  &kp D         &hlt 14 F       &kp G             &kp H  &kp J  &kp K      &kp L    &kp SEMI
+  &kp A  &kp S  &kp D         &hlt 15 F       &kp G             &kp H  &kp J  &kp K      &kp L    &kp SEMI
   &kp Z  &kp X  &kp C         &kp V           &kp B             &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH
                               &m_warpd_click  &macro_mod_off    &none  &none
             >;
@@ -1757,7 +1788,7 @@
   &kp Q        &kp W        &kp E         &kp R         &kp T    &kp Y  &kp U         &kp I         &kp O        &kp P
   &hrm LGUI A  &hrm LALT S  &hrm LCTRL D  &hrm LSHFT F  &kp G    &kp H  &hrm LSHFT J  &hrm LCTRL K  &hrm LALT L  &hrm LGUI SEMI
   &kp Z        &kp X        &kp C         &kp V         &kp B    &kp N  &kp M         &kp COMMA     &kp DOT      &kp SLASH
-                                          &mo 16        &none    &none  &none
+                                          &mo 17        &none    &none  &none
             >;
         };
 
