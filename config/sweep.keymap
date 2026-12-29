@@ -1482,7 +1482,7 @@
             key-positions = <17 18>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 2>;
+            layers = <0 1 2 11>;
         };
 
         c_to_en_2 {
@@ -1490,7 +1490,7 @@
             key-positions = <12 11>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 2>;
+            layers = <0 1 2 11>;
         };
 
         combo_mouse_exit_2 {
@@ -1583,7 +1583,7 @@
             key-positions = <18 19>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 2>;
+            layers = <0 1 2 11>;
         };
 
         c_to_nesito_2 {
@@ -1591,7 +1591,7 @@
             key-positions = <28 29>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
-            layers = <0 1 2>;
+            layers = <0 1 2 11>;
         };
     };
 
