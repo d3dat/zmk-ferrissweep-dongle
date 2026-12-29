@@ -1107,6 +1107,7 @@
             key-positions = <12 13>;
             timeout-ms = <70>;
             require-prior-idle-ms = <350>;
+            layers = <0 1 2>;
         };
 
         combo_bootloader_l {
@@ -1481,6 +1482,7 @@
             key-positions = <17 18>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
+            layers = <0 1 2>;
         };
 
         c_to_en_2 {
@@ -1488,6 +1490,7 @@
             key-positions = <12 11>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
+            layers = <0 1 2>;
         };
 
         combo_mouse_exit_2 {
@@ -1580,6 +1583,7 @@
             key-positions = <18 19>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
+            layers = <0 1 2>;
         };
 
         c_to_nesito_2 {
@@ -1587,6 +1591,7 @@
             key-positions = <28 29>;
             timeout-ms = <50>;
             require-prior-idle-ms = <350>;
+            layers = <0 1 2>;
         };
     };
 
@@ -1734,7 +1739,7 @@
   &kp RU_CYRILLIC_CHE  &kp RU_CYRILLIC_PE  &kp RU_CYRILLIC_ER  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_TSE    &kp RU_CYRILLIC_YU     &kp RU_CYRILLIC_KA    &kp RU_CYRILLIC_A        &kp RU_CYRILLIC_U   &kp RU_CYRILLIC_SOFT_SIGN
   &kp RU_CYRILLIC_VE   &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_ZE     &kp RU_CYRILLIC_SHA    &kp RU_CYRILLIC_O     &kp RU_CYRILLIC_I        &kp RU_CYRILLIC_IE  &kp RU_CYRILLIC_YA
   &kp RU_CYRILLIC_GHE  &kp RU_CYRILLIC_BE  &kp RU_CYRILLIC_DE  &kp RU_CYRILLIC_EL  &kp RU_CYRILLIC_ZHE    &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_HA  &kp RU_CYRILLIC_EF
-                                                               &kp SPACE           &none                  &none                  &none
+                                                               &kp SPACE           &none                  &m_to_en               &none
             >;
         };
 
